@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title th:text="${title}">タイトル</title>
+</head>
+<body>
+    <header th:fragment="commonHeader">
+        <div>
+            <h1>cheers!</h1>
+        </div>
+        <div class="header_button">
+            <form action="">
+                <button type="submit">会員登録</button>
+            </form>
+            <form action="">
+                <button type="submit">ログイン</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="side_menu">
+        
+    </div>
+
+</body>
+</html>
