@@ -47,7 +47,7 @@ public class BlogController {
     public String detail(@PathVariable Long id, Model model) {
         Optional<Blog> blogOpt = blogService.findById(id);
         if (blogOpt.isEmpty()) {
-            return "redirect:/books";
+            return "redirect:/blog";
         }
         model.addAttribute("blog", blogOpt.get());
         return "blog/detail";
